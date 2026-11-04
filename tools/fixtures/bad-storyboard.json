@@ -1,0 +1,9 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT-001",
+      "purpose": "开场",
+      "type": "medium"
+    }
+  ]
+}

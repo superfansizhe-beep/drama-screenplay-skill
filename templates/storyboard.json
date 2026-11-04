@@ -1,0 +1,25 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT-001",
+      "source": "SC01-A01",
+      "purpose": "用账本扉页建立面馆不催债的规则",
+      "type": "medium",
+      "duration_seconds": 15,
+      "dialogue": [
+        { "speaker": "岑夏", "text": "我先走。钥匙你收着。", "placement": "in" }
+      ],
+      "sfx": ["环境: 排练室空椅"]
+    },
+    {
+      "shot_id": "SHOT-002",
+      "source": "SC01-A02",
+      "purpose": "让梁锋的窘迫通过湿衣与空钱包变得可见",
+      "type": "close-up",
+      "duration_seconds": 12,
+      "dialogue": [
+        { "speaker": "梁锋", "text": "我跑不掉。", "placement": "in" }
+      ]
+    }
+  ]
+}
